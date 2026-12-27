@@ -47,7 +47,7 @@ def create_parser():
                                ' are processed.')
     optional.add_argument('-exd', '--exclude-dates', nargs='+',
                           help='Date to be excluded from stack processing (format: YYYYMMDD)')
-    optional.add_argument('-p', '--pol', dest='pol', nargs='+', default='co-pol',
+    optional.add_argument('-p', '--pol', dest='pol', default='co-pol',
                           choices=['co-pol', 'cross-pol', 'dual-pol'],
                           help='Polarization to process: %(choices)s ')
     optional.add_argument('-dx', '--x-spac', type=float, default=5,
